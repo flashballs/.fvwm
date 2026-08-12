@@ -1,0 +1,6 @@
+#left right top botom gaps
+EwmhBaseStruts 0 0 30 0
+Style Tint2 !Borders, !Title, WindowListSkip,
+Style Tint2 Sticky, StaysOnBottom
+Style * !Icon
+

@@ -1,0 +1,29 @@
+Silent Key 1     A 4 GotoDesk 0 0
+Silent Key 2     A 4 GotoDesk 0 1
+Silent Key 3     A 4 GotoDesk 0 2
+Silent Key 4     A 4 GotoDesk 0 3
+
+Silent Key 1     A S4 MovetoDesk 0 0
+Silent Key 2     A S4 MovetoDesk 0 1
+Silent Key 3     A S4 MovetoDesk 0 2
+Silent Key 4     A S4 MovetoDesk 0 3
+
+Key t     A 4 Exec exec st 
+Key f     A 4 Exec exec firefox-bin
+Key f     A 4S Exec exec firefox-bin --private-window
+Key e     A 4S Exec exec st -e mc
+Key e     A 4S Exec exec xfe
+Key s     A 4S Exec exec steam
+
+Key q     A 4 Close
+Key u     A 4 Maximize fullscreen
+Key m     A 4 Maximize
+Key r     A 4 Menu MenuFvwmRoot
+
+Key XF86AudioRaiseVolume A A Exec exec pactl set-sink-volume @DEFAULT_SINK@ +5%
+Key XF86AudioLowerVolume A A Exec exec pactl set-sink-volume @DEFAULT_SINK@ -5%
+Key XF86AudioMute A A Exec exec pactl set-sink-mute @DEFAULT_SINK@ toggle
+
+Key XF86MonBrightnessUp   A N Exec exec brightnessctl set +5%
+Key XF86MonBrightnessDown A N Exec exec brightnessctl set 5%-
+

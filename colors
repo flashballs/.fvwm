@@ -1,0 +1,25 @@
+######
+# 3: Colorsets
+#
+#   0 - Default
+#   1 - Inactive Windows
+#   2 - Active Window
+#   3 - Inactive Windows Borders
+#   4 - Active Windows Borders
+#   5 - Menu - Inactive Item
+#   6 - Menu - Active Item
+#   7 - Menu - Grayed Item
+#   8 - Menu - Title
+#  10+ Modules
+###########
+Colorset 0  fg #839496, bg #002b36
+Colorset 1  fg #002b36, bg #002b36
+Colorset 2  fg #839496, bg #073642
+Colorset 3  fg #839496, bg #002b36, hi #002b36, sh #002b36
+Colorset 4  fg #839496, bg #073642, hi #073642, sh #073642
+Colorset 5  fg #839496, bg #002b36
+Colorset 6  fg #839496, bg #073642
+Colorset 7  fg #839496, bg #073642
+Colorset 8  fg #839496, bg #002b36
+
+
